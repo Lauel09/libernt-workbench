@@ -1,0 +1,11 @@
+*.key
+lntpush/build/
+lntpush/overlay-*.lst
+__pycache__/
+.mypy_cache/
+.DS_Store
+*.qcow2*
+*.img
+*.iso
+*.DMP
+*.dmp
