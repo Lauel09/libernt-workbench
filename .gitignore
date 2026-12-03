@@ -1,5 +1,6 @@
 *.key
 lntpush/build/
+lntpush/serve
 lntpush/overlay-*.lst
 __pycache__/
 .mypy_cache/
